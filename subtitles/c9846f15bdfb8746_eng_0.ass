@@ -1,0 +1,403 @@
+[Script Info]
+Title: English (US)
+Original Script: Showgate  [http://www.crunchyroll.com/user/Showgate]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: No margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0000,0000,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.44,0:00:06.42,Main,Sara,0000,0000,0000,,What is all this? Some kind of bullying?
+Dialogue: 0,0:00:06.42,0:00:09.40,Main,Yayoi,0000,0000,0000,,I believe they're gifts for Valentine's Day.
+Dialogue: 0,0:00:09.44,0:00:14.07,Main,Sign,0000,0000,0000,,{\fad(520,480)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#{\c&H608CC3&}Valentine's{\c&HFFFFFF&}INGifu
+Dialogue: 0,0:00:09.71,0:00:14.77,Main - Top,Sara,0000,0000,0000,,Good grief. We're not allowed \Nto bring snacks to school.
+Dialogue: 0,0:00:14.77,0:00:18.01,Main,Sara,0000,0000,0000,,Yayoi, do you happen to have a big bag?
+Dialogue: 0,0:00:18.01,0:00:20.35,Main,Yayoi,0000,0000,0000,,I shall prepare one immediately, my lady!
+Dialogue: 0,0:00:21.57,0:00:25.04,Main,Girls,0000,0000,0000,,Naganawa-san, please accept this!
+Dialogue: 0,0:00:25.04,0:00:27.40,Main,Yuna,0000,0000,0000,,Huh? Why are you giving these to me?
+Dialogue: 0,0:00:27.40,0:00:30.47,Main,Imahariyama,0000,0000,0000,,Well, you seem cool, you're super reliable,
+Dialogue: 0,0:00:30.47,0:00:32.74,Main,Imahariyama,0000,0000,0000,,and you're great at academics and sports.
+Dialogue: 0,0:00:32.74,0:00:34.99,Main,Imahariyama,0000,0000,0000,,Your fanbase is really growing right now.
+Dialogue: 0,0:00:34.99,0:00:36.10,Main,Yuna,0000,0000,0000,,Seriously?
+Dialogue: 0,0:00:36.59,0:00:38.39,Main,Sign,0000,0000,0000,,{\fnArial\b1\fay.05\fs14\c&HFAF7E8&\3c&HAA8B53&\4c&HAA8B53&\pos(299.333,128.667)}Kaburaya Detective Agency
+Dialogue: 0,0:00:36.59,0:00:38.39,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay.03\fs8\c&H5D262D&\an8\3c&H356EA3&\blur2\4c&HBE9546&\pos(322.762,242.285)}RAICHO
+Dialogue: 0,0:00:38.60,0:00:41.96,Main,Sara,0000,0000,0000,,Here, Yuna. Friendship chocolate from me.
+Dialogue: 0,0:00:41.96,0:00:45.19,Main,Yuna,0000,0000,0000,,Th-Thanks. Oh, and...
+Dialogue: 0,0:00:45.69,0:00:46.59,Main,Yuna,0000,0000,0000,,Here!
+Dialogue: 0,0:00:46.90,0:00:50.02,Main,Sosuke,0000,0000,0000,,Wow, those are homemade, aren't they?
+Dialogue: 0,0:00:50.02,0:00:52.86,Main,Sosuke,0000,0000,0000,,I'm impressed you can make sweets, too.
+Dialogue: 0,0:00:52.86,0:00:54.96,Main,Yuna,0000,0000,0000,,I-It's no big deal.
+Dialogue: 0,0:00:54.96,0:00:57.91,Main,Yuna,0000,0000,0000,,For truffle chocolates, you just \Nmelt them and make them round.
+Dialogue: 0,0:00:58.67,0:01:00.68,Main,Yuna,0000,0000,0000,,Whoa, these are really good!
+Dialogue: 0,0:01:00.68,0:01:04.20,Main,Yuna,0000,0000,0000,,They look totally normal, \Nbut they're super rich...
+Dialogue: 0,0:01:04.20,0:01:06.73,Main,Sara,0000,0000,0000,,That's because I made them from cacao beans.
+Dialogue: 0,0:01:06.73,0:01:07.78,Main,Yuna,0000,0000,0000,,For real?
+Dialogue: 0,0:01:07.78,0:01:10.10,Main,Sosuke,0000,0000,0000,,I'm glad you like them.
+Dialogue: 0,0:01:10.10,0:01:12.91,Main,Sosuke,0000,0000,0000,,I had to be her taste tester \Nover and over again.
+Dialogue: 0,0:01:12.91,0:01:17.55,Main,Yuna,0000,0000,0000,,Wow... But you need special tools to \Nmake chocolate from beans, don't you?
+Dialogue: 0,0:01:17.55,0:01:20.77,Main,Sara,0000,0000,0000,,I managed to pull it off\Nwith the power of Chinese martial arts.
+Dialogue: 0,0:01:21.15,0:01:25.71,Main,Yuna,0000,0000,0000,,Yeah, okay. I should be used to you\N spouting nonsense.
+Dialogue: 0,0:01:27.33,0:01:29.45,Main,Yuna,0000,0000,0000,,Here you go, sir. These are for you.
+Dialogue: 0,0:01:29.45,0:01:30.81,Main,Sosuke,0000,0000,0000,,Huh? For me?
+Dialogue: 0,0:01:30.81,0:01:33.01,Main,Yuna,0000,0000,0000,,You don't have to take them\Nif you don't want...
+Dialogue: 0,0:01:33.01,0:01:35.52,Main,Yuna,0000,0000,0000,,You're sick of chocolate\Nafter trying all of Sara's, right?
+Dialogue: 0,0:01:35.52,0:01:37.95,Main,Sosuke,0000,0000,0000,,Nah, I'll gladly take these.
+Dialogue: 0,0:01:38.46,0:01:41.69,Main,Sosuke,0000,0000,0000,,Chocolate's great for an energy boost\Nwhile I'm working,
+Dialogue: 0,0:01:41.69,0:01:43.49,Main,Sosuke,0000,0000,0000,,so I can never have enough.
+Dialogue: 0,0:01:43.76,0:01:47.55,Main,Yuna,0000,0000,0000,,I see! Well, I have plenty more, \Nso you can have these too.
+Dialogue: 0,0:01:47.55,0:01:48.22,Main,Sosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:48.81,0:01:51.39,Main,Sosuke,0000,0000,0000,,Wait, is this all chocolate?
+Dialogue: 0,0:01:51.39,0:01:52.20,Main,Yuna,0000,0000,0000,,Yup.
+Dialogue: 0,0:01:52.20,0:01:53.64,Main,Sosuke,0000,0000,0000,,Why do you have so much?
+Dialogue: 0,0:01:53.64,0:01:55.72,Main,Yuna,0000,0000,0000,,People were giving it to me at school.
+Dialogue: 0,0:01:55.72,0:01:58.21,Main,Yuna,0000,0000,0000,,But I don't need all this, so you can have it.
+Dialogue: 0,0:01:58.65,0:02:01.38,Main,Sosuke,0000,0000,0000,,Yeah, I'm pretty sure I shouldn't take this.
+Dialogue: 0,0:02:01.67,0:02:06.10,Main,Yuna,0000,0000,0000,,I made sure to keep any letters and remove\N any personal info, so don't worry.
+Dialogue: 0,0:02:07.43,0:02:10.31,Main,Sosuke,0000,0000,0000,,Good on you for being mindful \Nof people's privacy.
+Dialogue: 0,0:02:10.31,0:02:15.65,Main,Sara,0000,0000,0000,,Sosuke, I also have lots of chocolates \Nthat I received from school!
+Dialogue: 0,0:02:17.61,0:02:19.74,Main,Sosuke,0000,0000,0000,,Whoa, where'd you get all this?!
+Dialogue: 0,0:02:19.74,0:02:21.91,Main,Sara,0000,0000,0000,,They were Valentine's Day offerings!
+Dialogue: 0,0:02:21.91,0:02:23.34,Main,Yuna,0000,0000,0000,,Not bad.
+Dialogue: 0,0:02:23.34,0:02:25.81,Main,Sosuke,0000,0000,0000,,Just how popular are you two?
+Dialogue: 0,0:02:28.19,0:02:31.12,Main,Neya,0000,0000,0000,,It's been a month since we \Nstarted researching chocolate.
+Dialogue: 0,0:02:31.37,0:02:33.88,Main,Neya,0000,0000,0000,,We just barely made it in time, Sensei!
+Dialogue: 0,0:02:35.10,0:02:37.83,Main,Brenda,0000,0000,0000,,Now we're on par with specialty shops.
+Dialogue: 0,0:02:37.83,0:02:38.70,Main,Neya,0000,0000,0000,,Yeah!
+Dialogue: 0,0:02:41.70,0:02:43.56,Main,Tateyama,0000,0000,0000,,True, they're delicious...
+Dialogue: 0,0:02:43.56,0:02:46.46,Main,Tateyama,0000,0000,0000,,But because you got so lost in chocolatiering
+Dialogue: 0,0:02:46.46,0:02:49.40,Main,Tateyama,0000,0000,0000,,with no consideration for cost\Nand you've refused to work,
+Dialogue: 0,0:02:49.40,0:02:51.78,Main,Tateyama,0000,0000,0000,,please remember that the agency\N is now hemorrhaging.
+Dialogue: 0,0:02:51.78,0:02:55.28,Main,Brenda,0000,0000,0000,,I-I know that. But today marks the end of it!
+Dialogue: 0,0:02:55.28,0:02:57.19,Main,Neya,0000,0000,0000,,You just need to give these to him now!
+Dialogue: 0,0:02:57.19,0:02:58.36,Main,Neya,0000,0000,0000,,You've got this!
+Dialogue: 0,0:02:58.36,0:02:59.38,Main,Brenda,0000,0000,0000,,Right!
+Dialogue: 0,0:03:01.19,0:03:02.54,Main,Brenda,0000,0000,0000,,So, as you can see,
+Dialogue: 0,0:03:02.87,0:03:04.99,Main,Brenda,0000,0000,0000,,this job is sudden, but I'm counting on you.
+Dialogue: 0,0:03:04.99,0:03:06.07,Main,Sosuke,0000,0000,0000,,Sure.
+Dialogue: 0,0:03:06.07,0:03:09.58,Main,Sosuke,0000,0000,0000,,This is my first gig in a while, \Nso I'll go all out.
+Dialogue: 0,0:03:09.58,0:03:13.50,Main,Brenda,0000,0000,0000,,Is that so? Were you lonely,\Nnot getting to see me?
+Dialogue: 0,0:03:13.50,0:03:14.65,Main,Sosuke,0000,0000,0000,,No, not really.
+Dialogue: 0,0:03:15.46,0:03:17.84,Main,Brenda,0000,0000,0000,,B-By the way, Sosuke-kun...
+Dialogue: 0,0:03:17.84,0:03:21.09,Main,Brenda,0000,0000,0000,,I got my hands on some really \Ndelicious chocolates.
+Dialogue: 0,0:03:21.09,0:03:22.80,Main,Brenda,0000,0000,0000,,Would you like some?
+Dialogue: 0,0:03:22.80,0:03:23.48,Main,Sosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:23.48,0:03:24.44,Main,Brenda,0000,0000,0000,,What's the matter?
+Dialogue: 0,0:03:24.44,0:03:26.84,Main,Sosuke,0000,0000,0000,,Er, I'm definitely gonna have to pass.
+Dialogue: 0,0:03:26.84,0:03:30.38,Main,Sosuke,0000,0000,0000,,Sara and Yuna brought home a \Nstupid amount of chocolate today,
+Dialogue: 0,0:03:30.38,0:03:33.50,Main,Sosuke,0000,0000,0000,,so my life's gonna be filled \Nwith it for a while.
+Dialogue: 0,0:03:34.23,0:03:35.03,Main,Sosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:08.28,0:05:11.91,Main,Sign,0000,0000,0000,,{\fad(520,480)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#The{\c&H66D248&}Legend{\c&HF68CFB&}Begins
+Dialogue: 0,0:05:09.34,0:05:11.91,Main - Top,Puriketsu,0000,0000,0000,,Our first show is tomorrow, finally.
+Dialogue: 0,0:05:11.91,0:05:14.89,Main,Puriketsu,0000,0000,0000,,Hopefully people will show up.
+Dialogue: 0,0:05:14.89,0:05:18.68,Main,Noa,0000,0000,0000,,I will have all of the clan members come,\N so that should be no issue.
+Dialogue: 0,0:05:18.68,0:05:21.71,Main,Noa,0000,0000,0000,,I have also acquired staff to film it.
+Dialogue: 0,0:05:21.71,0:05:25.54,Main,Noa,0000,0000,0000,,Moreover, our homepage will go \Nlive at midnight tonight.
+Dialogue: 0,0:05:25.54,0:05:29.12,Main,Livia,0000,0000,0000,,Thank you so much for everything, Noa-dono.
+Dialogue: 0,0:05:29.12,0:05:30.02,Main,Puriketsu,0000,0000,0000,,Yeah.
+Dialogue: 0,0:05:31.15,0:05:35.60,Main,Noa,0000,0000,0000,,This is all to spread your presence \Nthroughout the world, Livia-sama!
+Dialogue: 0,0:05:35.93,0:05:38.06,Main,Sign,0000,0000,0000,,{\fad(470,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}The Next Day
+Dialogue: 0,0:05:38.41,0:05:42.15,Main,Noa,0000,0000,0000,,Livia-sama, I'm going to go \Non ahead for some meetings.
+Dialogue: 0,0:05:42.15,0:05:45.12,Main,Livia,0000,0000,0000,,Sure. Then I'll meet you at the venue at 6 PM.
+Dialogue: 0,0:05:45.12,0:05:46.15,Main,Noa,0000,0000,0000,,Okay.
+Dialogue: 0,0:05:46.74,0:05:49.70,Main,Sign,0000,0000,0000,,{\fnArial\fs10\move(141.091,2,141.091,260.546)\fry-10\frz-2\shad0\c&H583AB9&\3c&HB9BFC0&\b1}Famous {\fs12\c&H312F34&}Gifu Tanmen\N{\fs10\c&H583AB9&}Gifu Flagship Shop
+Dialogue: 0,0:05:46.74,0:05:49.70,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay.07\fax-.1\fs12\move(314.909,90.545,314.909,345)}Open
+Dialogue: 0,0:05:46.74,0:05:49.70,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs18\shad0\fay-.13\move(209.455,-171.091,209.455,87.455)\c&H735AA6&\3c&HCCC5C4&}"When you think of Gifu..."
+Dialogue: 0,0:05:46.74,0:05:49.70,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay-.07\fry-20\c&H524E51&\3c&HCCC5C4&\move(218.91,-120.909,218.91,137.637)}Gifu Tanmen
+Dialogue: 0,0:05:46.74,0:05:49.70,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay-.03\fs12\c&H6B9D57&\3c&HCCC5C4&\move(201.456,-62.727,201.456,195.819)}Gifu Flagship Store
+Dialogue: 0,0:05:48.45,0:05:49.70,Main,Employee,0000,0000,0000,,Thank you very much!
+Dialogue: 0,0:05:49.70,0:05:52.33,Main,Sign,0000,0000,0000,,{\an7\fnArial Black\fs20\shad0\bord0\c&H474A48&}Gifu Tanmen
+Dialogue: 0,0:05:53.93,0:05:57.19,Main,Livia,0000,0000,0000,,There's still time until our concert...
+Dialogue: 0,0:05:57.19,0:06:00.66,Main,Livia,0000,0000,0000,,I guess I'll go try my luck\N to liven things up!
+Dialogue: 0,0:06:00.67,0:06:03.13,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs12\shad0\frz357.5\3c&H573DD6&\move(583.776,195.482,583.161,88.636)}NEW\NMACHINES
+Dialogue: 0,0:06:00.67,0:06:03.13,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs12\shad0\frz357.5\3c&H573DD6&\move(84.308,194.308,84.308,86.846)}NEW\NMACHINES
+Dialogue: 0,0:06:00.67,0:06:03.13,Main,Sign,0000,0000,0000,,{\fnImpact\b1\fs18\shad0\frz357.5\3c&H573DD6&\c&H62F8F0&\move(180.307,194.923,180.307,87.461)}PACHINKO
+Dialogue: 0,0:06:00.67,0:06:03.13,Main,Sign,0000,0000,0000,,{\fnArial\fs10\shad0\c&H8078CC&\3c&HE2F1ED&\move(276.924,263.231,276.924,156)}Closing at 9 PM today
+Dialogue: 0,0:06:11.47,0:06:15.84,Main,Livia,0000,0000,0000,,I can't keep imposing on Noa-dono forever.
+Dialogue: 0,0:06:15.84,0:06:17.55,Main,Livia,0000,0000,0000,,Today's the day I win big!
+Dialogue: 0,0:06:40.85,0:06:42.24,Main - Italics,Game,0000,0000,0000,,You did it!
+Dialogue: 0,0:06:49.79,0:06:52.31,Main - Italics,Game,0000,0000,0000,,Super lucky!
+Dialogue: 0,0:06:54.26,0:06:58.48,Main,sign,0000,0000,0000,,{\fnArial Black\an9\fs14\shad0\bord1\pos(513.23,145.692)\c&H8E06A8&\3c&HB9B9B9&}1st try
+Dialogue: 0,0:06:54.59,0:06:56.10,Main,Livia,0000,0000,0000,,My word!
+Dialogue: 0,0:06:58.48,0:07:01.51,Main,Takeo,0000,0000,0000,,Hey, Livia-chan! Looks like \Nyou're stupid lucky today.
+Dialogue: 0,0:07:01.51,0:07:05.11,Main,Livia,0000,0000,0000,,Takeo-dono! I've never had anything \Nlike this happen before!
+Dialogue: 0,0:07:05.11,0:07:08.48,Main,Takeo,0000,0000,0000,,My luck's in the gutter today,\N so I'm gonna go home.
+Dialogue: 0,0:07:08.48,0:07:10.60,Main,Livia,0000,0000,0000,,By the way, what time is it now?
+Dialogue: 0,0:07:10.60,0:07:12.82,Main,Takeo,0000,0000,0000,,Let's see... Just a bit past 6.
+Dialogue: 0,0:07:12.82,0:07:14.88,Main,Livia,0000,0000,0000,,Wha—It's already that late?!
+Dialogue: 0,0:07:14.88,0:07:16.79,Main,Livia,0000,0000,0000,,I must get to the concert immediately!
+Dialogue: 0,0:07:17.25,0:07:18.88,Main,Takeo,0000,0000,0000,,Wait, you're quitting?
+Dialogue: 0,0:07:19.32,0:07:23.48,Main,Livia,0000,0000,0000,,There's something more important \Nto me than pachinko!
+Dialogue: 0,0:07:25.28,0:07:26.78,Main,Takeo,0000,0000,0000,,Livia-chan?!
+Dialogue: 0,0:07:35.58,0:07:36.97,Main,Livia,0000,0000,0000,,It's snowing this much?
+Dialogue: 0,0:07:46.88,0:07:48.43,Main,Livia,0000,0000,0000,,How could I let this happen?
+Dialogue: 0,0:07:48.79,0:07:52.80,Main,Livia,0000,0000,0000,,Even so, I cannot let some \Nmere snow get in my way!
+Dialogue: 0,0:07:56.87,0:07:59.55,Main,Puriketsu,0000,0000,0000,,Yeah, I'm not getting through to her.
+Dialogue: 0,0:07:59.55,0:08:02.90,Main,Noa,0000,0000,0000,,What could have befallen Livia-sama?
+Dialogue: 0,0:08:06.29,0:08:09.30,Main,Gyaru,0000,0000,0000,,Hey, where are there so \Nmany people here tonight?
+Dialogue: 0,0:08:09.30,0:08:11.50,Main,Gyaru,0000,0000,0000,,Someone famous performing?
+Dialogue: 0,0:08:11.50,0:08:12.50,Main,Party Peep,0000,0000,0000,,Uh...
+Dialogue: 1,0:08:12.50,0:08:14.75,Main,Party Peep,0000,0000,0000,,Grasshopper the Savior?
+Dialogue: 0,0:08:12.51,0:08:14.97,Main,Sign,0000,0000,0000,,{\fnArial Black\fs12\fscy140\fax.3\shad0\frz19.94\c&H545047&\3c&H421F03&\move(398.77,276.768,291.693,212.768,0,2442)}BAKUON SHOJO
+Dialogue: 0,0:08:12.51,0:08:14.97,Main,Sign,0000,0000,0000,,{\fnArial Black\fs12\fscy140\fax.3\shad0\frz19.94\c&H545047&\3c&H372301&\move(369.231,330.308,259.692,266.923)}Dry Well Orchestra & Yuta
+Dialogue: 0,0:08:12.51,0:08:14.97,Main,Sign,0000,0000,0000,,{\fnArial Black\fs16\fscy140\bord\fax.3\shad0\c&H010C02&\3c&H0B494C&\frz21.56\move(497.846,277.384,388.308,213.384)}Grasshopper the Savior
+Dialogue: 1,0:08:14.75,0:08:16.62,Main,Party Peep,0000,0000,0000,,Never heard of 'em.
+Dialogue: 0,0:08:33.79,0:08:37.36,Main,Staff,0000,0000,0000,,Grasshopper the Savior, \Nwe need you on standby.
+Dialogue: 0,0:08:37.36,0:08:38.46,Main,Puriketsu,0000,0000,0000,,Er, okay.
+Dialogue: 0,0:08:38.95,0:08:41.42,Main,Puriketsu,0000,0000,0000,,We're just gonna have to go on\N ourselves at this point.
+Dialogue: 0,0:08:46.03,0:08:48.33,Main,Livia,0000,0000,0000,,I'm sorry to keep you waiting!
+Dialogue: 0,0:08:48.33,0:08:49.67,Main,Noa,0000,0000,0000,,Livia-sama!
+Dialogue: 0,0:08:48.33,0:08:49.67,Main,Puriketsu,0000,0000,0000,,Livia-chan!
+Dialogue: 0,0:08:49.67,0:08:52.78,Main,Puriketsu,0000,0000,0000,,Jeez, you're late! The heck were you doing?
+Dialogue: 0,0:08:52.78,0:08:55.96,Main,Livia,0000,0000,0000,,I was fighting the devil's temptation.
+Dialogue: 0,0:08:55.96,0:08:57.56,Main,Noa,0000,0000,0000,,Impressive as ever, Livia-sama!
+Dialogue: 0,0:08:57.56,0:09:00.14,Main,Noa,0000,0000,0000,,You must've been protecting \Nthe world unnoticed!
+Dialogue: 0,0:09:00.14,0:09:04.43,Main,Puriketsu,0000,0000,0000,,I have no idea what's going on, \Nbut the real battle's yet to come!
+Dialogue: 0,0:09:04.43,0:09:05.38,Main,Noa and Livia,0000,0000,0000,,Right!
+Dialogue: 0,0:09:08.18,0:09:10.97,Main,Gyaru,0000,0000,0000,,Hey, when's the next band coming on?
+Dialogue: 0,0:09:12.15,0:09:14.12,Main,Puriketsu,0000,0000,0000,,Sorry to keep you guys waiting!
+Dialogue: 0,0:09:15.19,0:09:17.07,Main,Saito and Uchiyama,0000,0000,0000,,Livia-sama! Noa-sama!
+Dialogue: 0,0:09:27.04,0:09:29.72,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,This shining love is my pride!
+Dialogue: 0,0:09:29.38,0:09:30.57,Main,Gyaru,0000,0000,0000,,What even is this?
+Dialogue: 0,0:09:29.72,0:09:33.35,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,There's someone within my heart!
+Dialogue: 0,0:09:30.57,0:09:33.33,Main,Party Peep,0000,0000,0000,,N-No idea. But it's pretty awesome.
+Dialogue: 0,0:09:33.33,0:09:34.68,Main,Gyaru,0000,0000,0000,,True.
+Dialogue: 0,0:09:33.35,0:09:36.01,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,Looking around, I realize...
+Dialogue: 0,0:09:36.01,0:09:39.02,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,It's always been you!
+Dialogue: 0,0:09:39.59,0:09:42.32,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,I always longed for a sparkling love!
+Dialogue: 0,0:09:42.32,0:09:45.93,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,It helps me get through the days!
+Dialogue: 0,0:09:44.05,0:09:46.44,Main,Clan members,0000,0000,0000,,Livia-sama!
+Dialogue: 0,0:09:45.93,0:09:48.68,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,You're so precious that I can't help myself!
+Dialogue: 0,0:09:46.44,0:09:48.32,Main,Puriketsu; Livia; Noa,0000,0000,0000,,Thank you!
+Dialogue: 0,0:09:48.68,0:09:51.90,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,So it's always been you!
+Dialogue: 0,0:09:51.90,0:09:55.02,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,Come on, a little scratch is nothing!
+Dialogue: 1,0:09:55.02,0:09:58.21,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,Any backdrop that has actions \Nand strong convictions
+Dialogue: 0,0:09:55.03,0:09:58.66,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\b1\an8\c&HBC7EE0&\3c&HF7F4F4&\4c&HC68E91&\move(-54.615,70.308,144.615,70.308)}Manipulator
+Dialogue: 0,0:09:55.03,0:09:58.66,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\b1\an8\c&HBC7EE0&\3c&HF7F4F4&\4c&HC68E91&\move(212.308,70,417.231,70)}Vocalist
+Dialogue: 0,0:09:55.03,0:09:58.66,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\b1\an8\move(499.077,68.769,699.077,68.769)\c&HBC7EE0&\3c&HF7F4F4&\4c&HC68E91&}Guitarist
+Dialogue: 0,0:09:58.21,0:10:01.33,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,will never waver!
+Dialogue: 0,0:09:58.82,0:10:01.55,Main,Sign,0000,0000,0000,,{\fad(1,80)\fnCourier New\b1\fs20\shad0\bord1\an8\c&H73D181&\pos(106.069,184.126)}Vocalist
+Dialogue: 0,0:09:58.93,0:10:01.47,Main,Sign,0000,0000,0000,,{\fad(1,80)\fnCourier New\b1\shad0\bord1\c&H73D181&\pos(338.363,275.819)}Asumi Yumisashi
+Dialogue: 0,0:10:01.26,0:10:04.60,Main,Sign,0000,0000,0000,,{\fad(90,80)\fnCourier New\b1\fs20\shad0\bord1\an8\c&HB55CBD&\pos(532.531,234.588)}Guitarist
+Dialogue: 0,0:10:01.33,0:10:07.88,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,I'm taking in love that \Nthrows out all logic!
+Dialogue: 1,0:10:01.35,0:10:04.60,Main,Sign,0000,0000,0000,,{\fad(120,80)\fnCourier New\b1\shad0\bord1\c&HB55CBD&\pos(338.363,275.819)}Livia de Udis
+Dialogue: 0,0:10:04.50,0:10:07.58,Main,Sign,0000,0000,0000,,{\fad(140,80)\fnCourier New\b1\fs14\shad0\bord1\an8\c&HD36084&\pos(517.762,213.05)}Religious Leader,\NMultimedia Creator,\NFangirl, Manipulator
+Dialogue: 0,0:10:04.52,0:10:07.58,Main,Sign,0000,0000,0000,,{\fad(80,80)\fnCourier New\b1\shad0\bord1\c&HD36084&\pos(338.363,275.819)}Noa Minakami
+Dialogue: 0,0:10:07.64,0:10:10.33,Main,Sign,0000,0000,0000,,{\fad(130,1)\fnImpact\c&H884976&\fax.3\an8\3c&HC29B78&\4c&H855E57&\pos(354.021,126.836)\frz342.4}Grasshopper {\c&HC1A37F&\4c&H7E3C28&\3c&H9D6B26&}the Savior
+Dialogue: 0,0:10:07.88,0:10:13.91,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,I wish to bask in that divine moment!
+Dialogue: 0,0:10:13.91,0:10:21.01,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,And you're the one who gave me all the love!
+Dialogue: 0,0:10:19.55,0:10:22.10,Main,Puriketsu,0000,0000,0000,,Thanks, everyone!
+Dialogue: 0,0:10:29.02,0:10:33.63,Main,Livia,0000,0000,0000,,Whew! Today's show was exciting as ever.
+Dialogue: 0,0:10:34.32,0:10:39.35,Main,Puriketsu,0000,0000,0000,,I never thought the day would come \Nthat we'd play such a huge venue!
+Dialogue: 0,0:10:40.45,0:10:42.34,Main,Noa,0000,0000,0000,,We've only just begun.
+Dialogue: 0,0:10:42.34,0:10:44.15,Main,Noa,0000,0000,0000,,It's not just Gifu anymore.
+Dialogue: 0,0:10:44.15,0:10:48.87,Main,Noa,0000,0000,0000,,There are now people who come from all\Nover to bask in Livia-sama's beauty.
+Dialogue: 0,0:10:49.37,0:10:50.34,Main,Three,0000,0000,0000,,Yes?
+Dialogue: 0,0:10:50.62,0:10:52.23,Main,Tsuchida,0000,0000,0000,,It's a pleasure to meet you.
+Dialogue: 0,0:10:52.23,0:10:56.14,Main,Tsuchida,0000,0000,0000,,I'm Tomoya Tsuchida from Gift Records.
+Dialogue: 0,0:10:56.14,0:10:58.04,Main,Tsuchida,0000,0000,0000,,Let me get straight to the point.
+Dialogue: 0,0:10:58.04,0:11:01.56,Main,Tsuchida,0000,0000,0000,,Would you like to sign with our company\Nand have your major debut?
+Dialogue: 0,0:11:04.74,0:11:07.02,Main,Three,0000,0000,0000,,Yes!
+Dialogue: 0,0:11:09.98,0:11:13.44,Main,Sign,0000,0000,0000,,{\an8\fnTimes New Roman\fs20\c&H68413F&\3c&HFDFDF8&\shad0\4c&HFDFDF8&\b1}Sawara Elementary School\N{\fs16}Graduation Ceremony
+Dialogue: 0,0:11:13.94,0:11:19.40,Main,Sign,0000,0000,0000,,{\fad(520,480)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#The{\c&HB7D839&}Princess{\c&HFFFFFF&}Graduates
+Dialogue: 0,0:11:14.15,0:11:17.82,Main - Top + Italics,Sosuke,0000,0000,0000,,She's graduating three months\Nafter enrolling at this school.
+Dialogue: 0,0:11:17.82,0:11:20.94,Main - Top + Italics,Sosuke,0000,0000,0000,,It's all so sudden that I don't \Neven feel anything about it.
+Dialogue: 0,0:11:21.41,0:11:24.53,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\fs10\shad0\pos(399.384,61.384)\c&H9985CA&\3c&HE2DFE0&\b1}Congratulatory{\c&H826F70&} Graduation Ceremony
+Dialogue: 0,0:11:26.76,0:11:29.28,Main - Italics,Sosuke,0000,0000,0000,,What the hell is my dad \Ndoing in the guest seats?
+Dialogue: 0,0:11:30.00,0:11:33.06,Main - Italics,Sosuke,0000,0000,0000,,He probably asked the principal or someone...
+Dialogue: 0,0:11:33.64,0:11:36.98,Main - Italics,Sosuke,0000,0000,0000,,That bastard didn't even \Nshow up for {\i0}my{\i1} graduation.
+Dialogue: 0,0:11:38.16,0:11:39.60,Main,Yamashita,0000,0000,0000,,Sara Kusanagi.
+Dialogue: 0,0:11:39.92,0:11:40.80,Main,Sara,0000,0000,0000,,Yes!
+Dialogue: 0,0:11:41.29,0:11:42.27,Main,Guardian A,0000,0000,0000,,Is that her?
+Dialogue: 0,0:11:42.27,0:11:43.62,Main,Guardian B,0000,0000,0000,,Oh, is that Her Highness?
+Dialogue: 0,0:11:43.62,0:11:45.12,Main - Italics,Sosuke,0000,0000,0000,,Huh? Wait, what?
+Dialogue: 0,0:11:45.12,0:11:47.96,Main - Italics,Sosuke,0000,0000,0000,,I knew that Sara was popular at school,
+Dialogue: 0,0:11:47.96,0:11:49.85,Main - Italics,Sosuke,0000,0000,0000,,but why are the parents making a fuss?
+Dialogue: 0,0:11:50.34,0:11:52.38,Main,Yamashita,0000,0000,0000,,Now, a farewell address\Nfrom the other students.
+Dialogue: 0,0:11:54.05,0:11:59.06,Main,Student A,0000,0000,0000,,To the elder students in the \Nsixth grade and Sara-sama,
+Dialogue: 0,0:11:59.06,0:12:02.10,Main,Student A,0000,0000,0000,,congratulations on your graduation.
+Dialogue: 0,0:12:02.10,0:12:04.75,Main - Top,All,0000,0000,0000,,Congratulations!
+Dialogue: 0,0:12:03.20,0:12:05.98,Main - Italics,Sosuke,0000,0000,0000,,Yeah, that's much more like it...
+Dialogue: 0,0:12:05.98,0:12:07.48,Main - Italics,Sosuke,0000,0000,0000,,Wait, "Sara-sama"?!
+Dialogue: 0,0:12:07.82,0:12:17.48,Main,Student B,0000,0000,0000,,The days we spent with the sixth-graders \Nand Sara-sama will be always be dear to us.
+Dialogue: 0,0:12:17.48,0:12:21.45,Main,Student B,0000,0000,0000,,Thank you very much for so many\N amazing memories.
+Dialogue: 0,0:12:21.80,0:12:24.79,Main,Students,0000,0000,0000,,Thank you very much!
+Dialogue: 0,0:12:24.79,0:12:26.40,Main - Italics,Sosuke,0000,0000,0000,,Really, no one's saying anything?!
+Dialogue: 0,0:12:26.40,0:12:30.11,Main,Student C,0000,0000,0000,,We will never forget December 13th,
+Dialogue: 0,0:12:30.11,0:12:35.65,Main,Student C,0000,0000,0000,,the day that the great Sara Kusanagi-sama\N enrolled at our school.
+Dialogue: 0,0:12:35.65,0:12:38.47,Main,All,0000,0000,0000,,Thanks for coming to our school!
+Dialogue: 0,0:12:38.47,0:12:44.66,Main,Yume Mizusawa,0000,0000,0000,,Sara-sama protected me (warawa)\N as the assistant leader.
+Dialogue: 0,0:12:44.66,0:12:48.95,Main,Student D,0000,0000,0000,,Thanks to Sara-sama, everyone \Nin our class got along.
+Dialogue: 0,0:12:48.95,0:12:52.79,Main - Top,Student E,0000,0000,0000,,I was able to stop my parents from divorcing.
+Dialogue: 0,0:12:51.65,0:12:55.37,Main - Italics,Sosuke,0000,0000,0000,,What in the world am I being \Nforced to watch right now?
+Dialogue: 0,0:12:52.79,0:12:56.16,Main - Top,Student F,0000,0000,0000,,My NEET older brother actually got a job.
+Dialogue: 0,0:12:56.16,0:13:03.13,Main,Yume Mizusawa,0000,0000,0000,,Sara-sama, thank you very much \Nfor enrolling at our school.
+Dialogue: 0,0:13:03.13,0:13:06.38,Main - Top,All,0000,0000,0000,,Thank you very much!
+Dialogue: 0,0:13:03.78,0:13:07.83,Main - Italics,Sosuke,0000,0000,0000,,Seriously, how the hell was she spending \Nher elementary school days?
+Dialogue: 0,0:13:07.83,0:13:10.11,Main,Yamashita,0000,0000,0000,,Now, the graduating class\Nwill give their response.
+Dialogue: 0,0:13:10.11,0:13:14.42,Main,Yamashita,0000,0000,0000,,We traditionally have all \Nof them participate, but this year,
+Dialogue: 0,0:13:14.42,0:13:17.67,Main,Yamashita,0000,0000,0000,,Sara Kusanagi-san will represent them.
+Dialogue: 0,0:13:17.71,0:13:18.82,Main - Italics,Sosuke,0000,0000,0000,,Why, though?!
+Dialogue: 0,0:13:18.82,0:13:21.13,Main - Italics,Sosuke,0000,0000,0000,,I didn't hear anything about this!
+Dialogue: 0,0:13:24.21,0:13:26.24,Main,Sara,0000,0000,0000,,To the rest of the student body,
+Dialogue: 0,0:13:26.24,0:13:30.54,Main,Sara,0000,0000,0000,,that was a lovely address from the heart.
+Dialogue: 0,0:13:30.54,0:13:35.87,Main,Sara,0000,0000,0000,,I am now certain that I am leaving \Nthis school in worthy hands.
+Dialogue: 0,0:13:37.56,0:13:38.83,Main,Students,0000,0000,0000,,Sara-sama...
+Dialogue: 0,0:13:39.38,0:13:43.18,Main - Italics,Sosuke,0000,0000,0000,,Why is Sara the representative when \Nshe's only been here for three months?!
+Dialogue: 0,0:13:42.00,0:13:49.50,Main - Top,Sara,0000,0000,0000,,That I got to spend my first school\Nexperience with all of you wonderful students
+Dialogue: 0,0:13:43.18,0:13:46.37,Main - Italics,Sosuke,0000,0000,0000,,I'm so curious now that I can't \Nfocus on what she's saying!
+Dialogue: 0,0:13:49.50,0:13:52.62,Main,Sara,0000,0000,0000,,was extremely fortuitous indeed.
+Dialogue: 0,0:13:56.43,0:14:01.08,Main,Sara,0000,0000,0000,,Lastly, I would like \Nto thank you all with a song.
+Dialogue: 0,0:14:01.08,0:14:03.39,Main,Sara,0000,0000,0000,,Now, bring on the music!
+Dialogue: 0,0:14:03.93,0:14:07.61,Main - Top,Sara,0000,0000,0000,,"Just a Positive Pop Song \Nwith Uplifting Lyrics!"
+Dialogue: 0,0:14:04.44,0:14:07.61,Main,Sign,0000,0000,0000,,{\fad(470,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}*That's the name of the song
+Dialogue: 0,0:14:08.14,0:14:09.57,Main - Italics,Sosuke,0000,0000,0000,,Huh? What?
+Dialogue: 0,0:14:09.86,0:14:15.05,Main,Sara,0000,0000,0000,,Let's celebrate our new journey \Nby bringing the house down!
+Dialogue: 0,0:14:17.59,0:14:20.43,Main - Top + Italics,Sara Song,0000,0000,0000,,There's hope within your heart!
+Dialogue: 0,0:14:20.43,0:14:22.83,Main - Top + Italics,Sara Song,0000,0000,0000,,And your smile is right here!
+Dialogue: 0,0:14:23.15,0:14:25.93,Main - Top + Italics,Sara Song,0000,0000,0000,,Today is a glorious day!
+Dialogue: 0,0:14:25.93,0:14:29.15,Main - Top + Italics,Sara Song,0000,0000,0000,,It's very important and like no other!
+Dialogue: 0,0:14:28.50,0:14:30.19,Main,Sosuke,0000,0000,0000,,Dear god, they have pen lights...
+Dialogue: 0,0:14:29.15,0:14:31.62,Main - Top + Italics,Sara Song,0000,0000,0000,,There's courage within your heart!
+Dialogue: 0,0:14:30.19,0:14:33.16,Main,Yayoi,0000,0000,0000,,Excuse me. You're Sara-sama's \Nfather, aren't you?
+Dialogue: 0,0:14:31.62,0:14:34.28,Main - Top + Italics,Sara Song,0000,0000,0000,,And the tears make your eyes misty!
+Dialogue: 0,0:14:33.16,0:14:33.81,Main,Sosuke,0000,0000,0000,,Huh?!
+Dialogue: 0,0:14:33.81,0:14:35.71,Main,Yayoi,0000,0000,0000,,Please, take this.
+Dialogue: 0,0:14:34.28,0:14:39.90,Main - Top + Italics,Sara Song,0000,0000,0000,,I'm sure you want to say a lot of thank-yous!
+Dialogue: 0,0:14:35.71,0:14:36.95,Main,Sosuke,0000,0000,0000,,Th-Thank you...
+Dialogue: 0,0:14:39.90,0:14:45.40,Main - Top + Italics,Sara Song,0000,0000,0000,,Do you know what lies at \Nthe end of the blue sky?
+Dialogue: 0,0:14:45.40,0:14:50.53,Main - Top + Italics,Sara Song,0000,0000,0000,,It's probably filled with \Na lot of awesome things!
+Dialogue: 0,0:14:50.53,0:14:53.13,Main - Italics,Sosuke,0000,0000,0000,,Still not an athletic bone in her body.
+Dialogue: 0,0:14:50.53,0:14:53.48,Main - Top + Italics,Sara Song,0000,0000,0000,,See? Everyone's happy!
+Dialogue: 0,0:14:53.48,0:14:56.00,Main - Top + Italics,Sara Song,0000,0000,0000,,See? Everyone's saying congrats!
+Dialogue: 0,0:14:56.00,0:15:01.91,Main - Top + Italics,Sara Song,0000,0000,0000,,Today, I feel like I want \Nto run towards the future!
+Dialogue: 0,0:15:01.17,0:15:02.59,Main - Italics,Sosuke,0000,0000,0000,,Good grief...
+Dialogue: 0,0:15:01.91,0:15:04.69,Main - Top + Italics,Sara Song,0000,0000,0000,,See? Everyone's happy!
+Dialogue: 0,0:15:03.34,0:15:06.81,Main - Italics,Sosuke,0000,0000,0000,,She's definitely making one hell \Nof a memory in the end.
+Dialogue: 0,0:15:04.69,0:15:07.33,Main - Top + Italics,Sara Song,0000,0000,0000,,See? Everyone's saying congrats!
+Dialogue: 0,0:15:07.33,0:15:11.72,Main - Top + Italics,Sara Song,0000,0000,0000,,Let's smile and laugh lots today!
+Dialogue: 0,0:15:11.72,0:15:13.94,Main,Sara,0000,0000,0000,,Thank you!
+Dialogue: 0,0:15:18.99,0:15:20.77,Main,Yayoi,0000,0000,0000,,By the way, Sara-sama...
+Dialogue: 0,0:15:20.77,0:15:21.53,Main,Sara,0000,0000,0000,,Hmm?
+Dialogue: 0,0:15:21.53,0:15:24.53,Main,Yayoi,0000,0000,0000,,What's your type?
+Dialogue: 0,0:15:24.53,0:15:27.98,Main,Sara,0000,0000,0000,,Well, whoever it may be,\N we'd have to start off as friends.
+Dialogue: 0,0:15:27.98,0:15:31.82,Main,Yayoi,0000,0000,0000,,So you're not really interested\Nin anyone your age or younger?
+Dialogue: 0,0:15:31.82,0:15:33.40,Main,Sara,0000,0000,0000,,That could be.
+Dialogue: 0,0:15:33.40,0:15:36.45,Main,Yayoi,0000,0000,0000,,So, what are you into if they're older?
+Dialogue: 0,0:15:37.88,0:15:39.66,Main,Sara,0000,0000,0000,,Let's see...
+Dialogue: 0,0:15:39.99,0:15:44.56,Main,Sara,0000,0000,0000,,Someone who, despite how plain they look,\Nalways responds to the dumb things I say
+Dialogue: 0,0:15:44.56,0:15:47.47,Main,Sara,0000,0000,0000,,and is so kind that it might even\Nbe to a fault, perhaps.
+Dialogue: 0,0:15:47.47,0:15:50.41,Main,Yayoi,0000,0000,0000,,What? That seems super specific...
+Dialogue: 0,0:15:50.41,0:15:52.13,Main,Yayoi,0000,0000,0000,,Are you talking about an actual person?
+Dialogue: 0,0:15:52.13,0:15:54.16,Main,Sara,0000,0000,0000,,Well... who knows?
+Dialogue: 0,0:15:57.10,0:16:03.07,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,I wish to bask in that divine moment!
+Dialogue: 0,0:15:57.72,0:16:02.44,Main,Sign,0000,0000,0000,,{\fad(520,480)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#The{\c&HE684D6&}Legend{\c&HD36084&}Ends
+Dialogue: 0,0:16:03.07,0:16:09.90,Main - Top + Italics,Puriketsu Song,0000,0000,0000,,And you're the one who gave me all the love!
+Dialogue: 0,0:16:11.29,0:16:13.44,Main,Puriketsu,0000,0000,0000,,Thank you!
+Dialogue: 0,0:16:16.91,0:16:21.35,Main,Puriketsu,0000,0000,0000,,And now, we have a really huge \Nannouncement for you guys.
+Dialogue: 0,0:16:22.54,0:16:24.03,Main,Puriketsu,0000,0000,0000,,Ready, and...
+Dialogue: 0,0:16:24.03,0:16:29.43,Main,Three,0000,0000,0000,,Grasshopper the Savior \Nis doing our major debut!
+Dialogue: 0,0:16:50.32,0:16:52.16,Main,Noa,0000,0000,0000,,Here you are, Livia-sama.
+Dialogue: 0,0:16:52.16,0:16:53.66,Main,Livia,0000,0000,0000,,Thank you kindly.
+Dialogue: 0,0:16:53.66,0:16:57.86,Main,Livia,0000,0000,0000,,Now, let us toast to a \Nsuccessful national tour!
+Dialogue: 0,0:16:58.60,0:16:59.69,Main,Noa,0000,0000,0000,,Cheers!
+Dialogue: 0,0:16:59.70,0:17:07.23,Main,Sign,0000,0000,0000,,{\fnImpact\c&HB47EDD&\3c&HFEFBFF&\4c&HBC838E&\frz5.424\move(303.383,147.539,303.383,417.539)}Grasshopper {\c&HFCFCF8&\4c&H744848&\3c&HE3D45D&}the Savior
+Dialogue: 1,0:17:03.18,0:17:05.92,Main,Livia,0000,0000,0000,,We'll finally getting our \Nmajor debut next month.
+Dialogue: 0,0:17:05.92,0:17:08.38,Main,Noa,0000,0000,0000,,It's all happened so fast.
+Dialogue: 0,0:17:12.82,0:17:19.12,Main,Noa,0000,0000,0000,,Livia-sama, thank you so very \Nmuch for appearing before me.
+Dialogue: 0,0:17:19.49,0:17:22.53,Main,Noa,0000,0000,0000,,I was forced to become a religious \Nleader at a young age,
+Dialogue: 0,0:17:22.53,0:17:27.83,Main,Noa,0000,0000,0000,,so I never had any of the normal\Nexperiences people have growing up.
+Dialogue: 0,0:17:27.83,0:17:29.03,Main,Livia,0000,0000,0000,,Noa-dono...
+Dialogue: 0,0:17:29.03,0:17:34.18,Main,Noa,0000,0000,0000,,So, for me, spending this time\Nwith you and Asumi-san
+Dialogue: 0,0:17:34.18,0:17:38.44,Main,Noa,0000,0000,0000,,was so much fun that \Nit felt like reclaiming my youth.
+Dialogue: 0,0:17:39.31,0:17:43.15,Main,Livia,0000,0000,0000,,And even more fun days await us.
+Dialogue: 0,0:17:43.15,0:17:48.63,Main,Noa,0000,0000,0000,,You're right. I want to become even happier.
+Dialogue: 0,0:17:48.97,0:17:50.81,Main,Livia,0000,0000,0000,,Noa-dono...
+Dialogue: 0,0:17:51.08,0:17:53.29,Main - Italics,Livia,0000,0000,0000,,O-Oh dear...
+Dialogue: 0,0:17:55.15,0:17:57.38,Main,Livia,0000,0000,0000,,Sounds like Puriketsu-dono is here!
+Dialogue: 0,0:17:57.38,0:17:58.25,Main,Noa,0000,0000,0000,,Tch.
+Dialogue: 0,0:18:00.66,0:18:04.44,Main,Detective,0000,0000,0000,,We're with the police. \NYou must be Noa Kinoshita-san.
+Dialogue: 0,0:18:04.44,0:18:05.76,Main,Noa,0000,0000,0000,,Yes.
+Dialogue: 0,0:18:06.45,0:18:11.45,Main,Detective,0000,0000,0000,,We have a warrant for your arrest \Non suspicion of insider trading.
+Dialogue: 0,0:18:11.45,0:18:13.85,Main,Detective,0000,0000,0000,,Would you accompany us to the station?
+Dialogue: 0,0:18:13.85,0:18:15.56,Main,Livia,0000,0000,0000,,Th-The police?!
+Dialogue: 0,0:18:15.56,0:18:16.75,Main,Livia,0000,0000,0000,,Noa-dono...
+Dialogue: 0,0:18:17.46,0:18:19.02,Main,Livia,0000,0000,0000,,"In-cider"?
+Dialogue: 0,0:18:21.33,0:18:26.00,Main,Sign,0000,0000,0000,,{\fad(220,1)\fnCourier New\b1\fs20\shad0\bord0\an8\c&HBC838E&\pos(557.146,208.126)}Suspect
+Dialogue: 0,0:18:21.33,0:18:26.00,Main,Sign,0000,0000,0000,,{\fad(220,1)\fnCourier New\b1\shad0\bord2\fs22\c&HD36084&\pos(370.978,284.435)}Noa Minakami (Real name: Noa Kinoshita)
+Dialogue: 0,0:18:21.39,0:18:24.51,Main - Top,Noa,0000,0000,0000,,I'm terribly sorry, Livia-sama.
+Dialogue: 0,0:19:51.46,0:19:55.96,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs14\shad0\c&H224453&\3c&H53DCED&\pos(320,96.133)\4c&H55DFEF&}I hope these peaceful days continue forever. \N-Sosuke Kaburaya
+Dialogue: 0,0:19:56.50,0:20:01.63,Main,Sign,0000,0000,0000,,{\fad(520,480)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608,290.364)}#ASaladBowlof{\c&H5ECDCE&}E{\c&HA6EF3C&}c{\c&HB47EDD&}c{\c&H608CC3&}e{\c&HBC838E&}n{\c&HA6EF3C&}t{\c&H5ECDCE&}r{\c&HB47EDD&}i{\c&HBC838E&}c{\c&H608CC3&}s
+Dialogue: 0,0:20:01.51,0:20:03.63,Main,Brenda,0000,0000,0000,,I'm the on-call lawyer, Aisaki.
+Dialogue: 0,0:20:04.28,0:20:08.34,Main,Noa,0000,0000,0000,,Sensei... is there any possibility\Nof me being found innocent?
+Dialogue: 0,0:20:14.52,0:20:17.44,Main,Sign,0000,0000,0000,,{\fnArial\b1\fay.27\fry10\pos(380,58.667)\c&HFAF7E8&\3c&HAE864B&\4c&HAE864B&}Kaburaya Detective Agency
+Dialogue: 0,0:20:15.57,0:20:17.43,Main - Italics,Casters,0000,0000,0000,,Good morning.
+Dialogue: 0,0:20:17.43,0:20:20.62,Main - Italics,Male Caster,0000,0000,0000,,Here's our first story on today's \Nedition of {\i0}Good Morning, Gifu{\i1}.
+Dialogue: 0,0:20:20.62,0:20:25.41,Main - Italics,Female Caster,0000,0000,0000,,Last night around 8 PM, a member of the \Ngirls' rock band Grasshopper the Savior,
+Dialogue: 0,0:20:25.41,0:20:30.97,Main - Italics,Female Caster,0000,0000,0000,,legal name Noa Kinoshita, was arrested\N on suspicion of insider trading.
+Dialogue: 0,0:20:30.97,0:20:32.78,Main,Sara,0000,0000,0000,,Huh, never heard of that band.
+Dialogue: 0,0:20:32.78,0:20:35.75,Main,Sosuke,0000,0000,0000,,A musician doing insider trading?
+Dialogue: 1,0:20:35.75,0:20:39.03,Main - Italics,Female Caster,0000,0000,0000,,Grasshopper the Savior, \Nthe band she belonged to,
+Dialogue: 0,0:20:38.71,0:20:51.52,Main,Sign,0000,0000,0000,,{\fnArial\fs14\shad0\pos(172.308,50.308)\c&H333732&\3c&HFFFFFF&\b1}Suspected of insider trading
+Dialogue: 0,0:20:38.71,0:20:51.52,Main,Sign,0000,0000,0000,,{\fnArial\fs8\shad0\bord0\pos(139.077,118)}Picture from her band's homepage
+Dialogue: 0,0:20:38.71,0:20:51.52,Main,Sign,0000,0000,0000,,{\an8\fnARial\fs10\shad0\c&H1D2018&\3c&HF2F9F7&\pos(518.154,97.385)}The day of their {\c&H5C3CAE&}major debut{\c&H1D2018&}...\N\N{\fnComic Sans MS\fs12\b1\shad0\3c&HC0F7FA&\c&HCB86E0&\pos(534,46)\fs8}Go{\c&HD5CB7C&}od {\c&H6CD2A0&}Morn{\c&H95B6D6&}ing, {\c&H3B0ECF&}Gi{\c&H3D87EC&}fu
+Dialogue: 0,0:20:38.71,0:20:51.52,Main,Sign,0000,0000,0000,,{\shad0\bord0\fnArial\b1\fs14\c&HEE789C&\pos(323.076,272)}Arrested {\c&HFFFFFF&}Suspect Noa Kinoshita (22)
+Dialogue: 1,0:20:39.03,0:20:41.34,Main - Italics,Female Caster,0000,0000,0000,,just announced at a show last night
+Dialogue: 1,0:20:41.34,0:20:45.15,Main - Italics,Female Caster,0000,0000,0000,,that they were going to have their \Nmajor debut through Gift Records.
+Dialogue: 1,0:20:45.15,0:20:49.41,Main - Italics,Female Caster,0000,0000,0000,,According a statement from the police,\NKinoshita found out in January
+Dialogue: 1,0:20:49.41,0:20:53.45,Main - Italics,Female Caster,0000,0000,0000,,from someone involved\Nthat Hirugano Electricity, Inc.
+Dialogue: 1,0:20:53.45,0:20:56.56,Main - Italics,Female Caster,0000,0000,0000,,would be bought out by a competitor.
+Dialogue: 1,0:20:56.56,0:20:58.85,Main - Italics,Female Caster,0000,0000,0000,,She's suspected of buying up Hirugano stock.
+Dialogue: 0,0:21:00.30,0:21:03.50,Main,Sara,0000,0000,0000,,She was actually in a band?!
+Dialogue: 0,0:21:03.50,0:21:05.78,Main,Sosuke,0000,0000,0000,,And they were going to have a major debut?
+Dialogue: 0,0:21:06.11,0:21:08.61,Main,Sosuke,0000,0000,0000,,I see this is all insane as usual...
+Dialogue: 0,0:21:13.49,0:21:16.12,Main,Puriketsu,0000,0000,0000,,I wonder what's gonna happen now.
+Dialogue: 0,0:21:16.12,0:21:17.23,Main,Livia,0000,0000,0000,,Who knows?
+Dialogue: 0,0:21:17.23,0:21:20.47,Main,Livia,0000,0000,0000,,Whatever will come, will come.
+Dialogue: 0,0:21:20.47,0:21:23.69,Main,Puriketsu,0000,0000,0000,,You're certainly taking this well, Livia-chan.
+Dialogue: 0,0:21:23.69,0:21:26.76,Main,Livia,0000,0000,0000,,Well, we've been through a lot...
+Dialogue: 0,0:21:26.76,0:21:29.63,Main,Livia,0000,0000,0000,,And I'm sure there will be\Na lot more in the future.
+Dialogue: 0,0:21:35.27,0:21:36.72,Main,Sosuke,0000,0000,0000,,Huh...
+Dialogue: 0,0:21:37.15,0:21:40.47,Main,Sosuke,0000,0000,0000,,I didn't know you took on cases \Nother than divorces, Brenda-san.
+Dialogue: 0,0:21:40.74,0:21:43.11,Main,Sosuke,0000,0000,0000,,Not to mention ones that wound up on TV.
+Dialogue: 0,0:21:43.11,0:21:45.44,Main,Brenda,0000,0000,0000,,But of course. Are you impressed?
+Dialogue: 0,0:21:45.84,0:21:47.39,Main,Sosuke,0000,0000,0000,,Sure, I guess.
+Dialogue: 0,0:21:47.39,0:21:48.52,Main,Brenda,0000,0000,0000,,I see.
+Dialogue: 0,0:21:49.31,0:21:53.81,Main,Brenda,0000,0000,0000,,As a lawyer, I'm going to do everything \Nin my power to get to the truth.
+Dialogue: 0,0:21:53.81,0:21:57.41,Main,Brenda,0000,0000,0000,,That means that I need you to work \Nyour butt off too, Sosuke-kun.
+Dialogue: 0,0:22:02.33,0:22:07.24,Main,Sara,0000,0000,0000,,To think that you'd end up on a job \Nfor the sake of Livia's bandmate...
+Dialogue: 0,0:22:07.24,0:22:09.60,Main,Sara,0000,0000,0000,,This world is truly never boring.
+Dialogue: 0,0:22:09.60,0:22:10.71,Main,Sosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:22:11.77,0:22:13.64,Main - Italics,Sosuke,0000,0000,0000,,Gifu City, Gifu Prefecture.
+Dialogue: 0,0:22:13.64,0:22:17.76,Main - Italics,Sosuke,0000,0000,0000,,One of the many local cities \Nin Japan that never stands out.
+Dialogue: 0,0:22:18.23,0:22:22.66,Main - Italics,Sosuke,0000,0000,0000,,But there are plenty of eccentrics \Nliving in cities like this.
+Dialogue: 0,0:22:22.66,0:22:26.45,Main - Italics,Sosuke,0000,0000,0000,,While they may affect each other's stories,
+Dialogue: 0,0:22:26.45,0:22:30.55,Main - Italics,Sosuke,0000,0000,0000,,they never blend together.\N They just keep writing their own.
+Dialogue: 0,0:22:39.88,0:22:41.84,Main,Sign,0000,0000,0000,,{\fnArial\fs14\shad0\fay.25\t(\fs(15))\move(138.461,45.385,123.692,34.308,0,1938)\3c&H73685B&}Gifu Keirin Cycling Racetrack
+Dialogue: 0,0:22:43.80,0:22:45.76,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\fs14\shad0\an6\c&H868479&\3c&HEBE8DD&}Kogane Shrine
+Dialogue: 0,0:22:55.94,0:23:00.69,Main - Italics,Sosuke,0000,0000,0000,,The rhapsody of these eccentrics that comes \Nto life in this boring town...
+Dialogue: 0,0:23:01.09,0:23:02.92,Main - Italics,Sosuke,0000,0000,0000,,will continue playing on.
+Dialogue: 0,0:23:51.66,0:23:54.94,Main,Sign,0000,0000,0000,,{\fad(520,1)\pos(562.462,309.385)\fnArial Black\shad0\bord1}The End
+
+ 
